@@ -24,7 +24,7 @@ object GameDetector {
      * The same names are declared in the manifest `<queries>` block.
      */
     internal val SUPPORTED_PACKAGES = setOf(
-        "com.LanPiaoPiao.PlantsVsZombiesRH",
+        "com.LanPiaoPiao.PlantsVsZombiesEN",
         "com.LanPiaoPiao.PlantsVsZombiesRHMod"
     )
 
