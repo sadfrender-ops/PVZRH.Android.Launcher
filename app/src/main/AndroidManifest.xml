@@ -32,7 +32,7 @@
     <!-- Android 11+: the two supported games, plus launchable apps for detection -->
     <queries>
         <package android:name="com.LanPiaoPiao.PlantsVsZombiesEN" />
-        <package android:name="com.LanPiaoPiao.PlantsVsZombiesRHMod" />
+        <package android:name="com.LanPiaoPiao.PlantsVsZombiesENMod" />
         <intent>
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
@@ -43,7 +43,7 @@
         android:allowBackup="false"
         android:extractNativeLibs="true"
         android:requestLegacyExternalStorage="true"
-        android:label="PVZRH Launcher"
+        android:label="PVZEN Launcher"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
