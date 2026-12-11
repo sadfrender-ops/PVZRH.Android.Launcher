@@ -25,7 +25,7 @@ object GameDetector {
      */
     internal val SUPPORTED_PACKAGES = setOf(
         "com.LanPiaoPiao.PlantsVsZombiesEN",
-        "com.LanPiaoPiao.PlantsVsZombiesRHMod"
+        "com.LanPiaoPiao.PlantsVsZombiesENMod"
     )
 
     /** True when Android 11+ package visibility already reveals a supported game. */
