@@ -60,13 +60,6 @@ private fun isCompleteTranslationLocale(locale: Locale?): Boolean {
     return script != "hant" && country !in setOf("TW", "HK", "MO")
 }
 
-private fun usesChineseAnnouncement(language: AppSettings.Language, locale: Locale?): Boolean =
-    when (language) {
-        AppSettings.Language.CHINESE, AppSettings.Language.CHINESE_TW -> true
-        AppSettings.Language.SYSTEM -> locale?.language?.equals("zh", ignoreCase = true) == true
-        else -> false
-    }
-
 /**
  * Main launcher Activity with Compose UI for BepInEx mod management.
  */
